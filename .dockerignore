@@ -1,0 +1,5 @@
+ComfyUI
+ComfyUI-MiniMaxH3Mod
+.git
+*.pyc
+__pycache__
